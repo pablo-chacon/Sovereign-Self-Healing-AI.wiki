@@ -1,6 +1,6 @@
 ---
 
-# A New Branch of AI: Sovereign, Self Healing AI
+# A New Branch of AI: Sovereign, Self Healing AI/Deterministic Sovereign AI
 
 ## Why this is different
 
