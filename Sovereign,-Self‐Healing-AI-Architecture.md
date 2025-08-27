@@ -12,11 +12,15 @@ The Sovereign, Self-Healing AI Architecture (SSHAI) is a fully autonomous framew
 - Modules operate asynchronously and independently, communicating only through the database.  
 - A self healing loop runs continuously, comparing planned versus actual outcomes and updating weights and penalties.  
 
-## Architecture Diagram  
+---
+
+## Architecture Diagram 
+
 ![SSHAI Architecture](https://raw.githubusercontent.com/pablo-chacon/Sovereign-Self-Healing-AI/main/docs/assets/sshai_architecture_dark.png)
 
 
-The diagram shows the one way flow. Data moves from devices and IoT clients, through the broker, into the database, then across autonomous modules. The self healing loop closes the cycle by correcting and updating the system. Read only outputs provide deterministic results through APIs and views.  
+
+The diagram is example of [[UrbanOS-POC](https://github.com/pablo-chacon/UrbanOS-POC)] implementation shows the one way flow. Data moves from devices and IoT clients, through the broker, into the database, then across autonomous modules. The self healing loop closes the cycle by correcting and updating the system. Read only outputs provide deterministic results through APIs and views.  
 
 ## Data Flow  
 1. Incoming data is received through private broker channels.  
