@@ -175,7 +175,7 @@ A sovereign system keeps itself healthy, and in doing so, it benefits each and e
 ## Creator
 
 **Emil Karlsson**
-Patent pending for the Sovereign, Self-Healing AI Architecture.
+Patent pending for the Sovereign, Self-Healing AI Architecture
 
 Contact: [[pablo-chacon-ai@proton.me](mailto:pablo-chacon-ai@proton.me)]
 
