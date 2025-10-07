@@ -1,8 +1,6 @@
 
 ---
 
-# A Theoretical Framework for Applying Sovereign, Self-Healing AI in Banking Systems
-
 ## Abstract
 
 Banking systems remain dependent on legacy COBOL platforms that were originally designed for batch processing and deterministic settlement. These systems are robust but fragile, costly to maintain, and difficult to adapt to modern digital expectations. This paper presents a theoretical architecture for combining Agentic-AI with Sovereign, Self-Healing AI to create a resilient, explainable, and evolvable banking platform. The proposed model maintains deterministic safety at its core while enhancing accessibility and adaptability at the edge.
