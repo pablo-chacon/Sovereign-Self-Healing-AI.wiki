@@ -1,8 +1,6 @@
 
 ---
 
-# A Theoretical Framework for Applying Sovereign, Self-Healing AI in Healthcare  
-
 ## Abstract  
 
 Medical treatment today is constrained by trial and error prescribing and generalized treatment ladders that often fail to reflect the complexity of individual patients. Sovereign, Self-Healing AI (SSHAI) introduces a deterministic framework that autonomously collects and processes medical data at machine level. By combining medication effectiveness data with anonymized and aggregated patient outcomes, SSHAI predicts the treatment most likely to succeed for an individual based on their unique profile. Physicians remain the final decision makers, but SSHAI functions as a sovereign intelligence layer that continuously improves itself through self healing feedback loops.  
